@@ -187,19 +187,10 @@ MIT License
 
 ## 👥 Authors
 
-## **Seekr Dev Team** — Built at the University of Washington
-
-1. Manvith Kothapalli
-Aditya Kumar
-Sanjit Subramaniam
-Neel Mehta
-
-## Seekr Dev Team — Built at the University of Washington
-
-Manvith Kothapalli
-Aditya Kumar
-Sanjit Subramaniam
-Neel Mehta
+- Manvith Kothapalli
+- Aditya Kumar
+- Sanjit Subramaniam
+- Neel Mehta
 
 ---
 
