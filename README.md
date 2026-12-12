@@ -194,6 +194,13 @@ Aditya Kumar
 Sanjit Subramaniam
 Neel Mehta
 
+## Seekr Dev Team — Built at the University of Washington
+
+Manvith Kothapalli
+Aditya Kumar
+Sanjit Subramaniam
+Neel Mehta
+
 ---
 
 *Made with determination to eliminate "email 20 professors and pray for a reply" forever.*
