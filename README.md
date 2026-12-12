@@ -188,7 +188,8 @@ MIT License
 ## 👥 Authors
 
 ## **Seekr Dev Team** — Built at the University of Washington
-Manvith Kothapalli
+
+1. Manvith Kothapalli
 Aditya Kumar
 Sanjit Subramaniam
 Neel Mehta
